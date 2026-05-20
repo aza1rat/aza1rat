@@ -1,4 +1,24 @@
-## Hi there 👋
+## Привет, я Артем. Занимаюсь нативной разработкой под Android!
+Ежедневно пользуюсь ОС Android и ценю удобство и креативность в приложениях. 
+Возможностей в системе предостаточно, и мне интересно погрузиться в разработку с головой!
+
+## Технологии и инструменты
+- Android SDK
+- Kotlin
+- MVVM
+- Activity
+- Fragment
+- Retrofit
+- Room
+- Kotlin Coroutines & Flow
+- LiveData
+- Glide
+- Gson
+- SharedPreferences
+- Koin
+
+## Связаться со мной
+Tg: https://t.me/rartka
 
 <!--
 **aza1rat/aza1rat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
