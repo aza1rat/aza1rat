@@ -6,6 +6,7 @@
 - Android SDK
 - Kotlin
 - MVVM
+- Gradle modules
 - Activity
 - Fragment
 - Retrofit
@@ -13,6 +14,7 @@
 - Kotlin Coroutines & Flow
 - LiveData
 - Glide
+- Adapter Delegates
 - Gson
 - SharedPreferences
 - Koin
