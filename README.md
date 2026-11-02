@@ -18,6 +18,15 @@
 - Gson
 - SharedPreferences
 - Koin
+- Jetpack Compose
+- Navigation Compose
+- MVI
+- Gradle Convention плагины
+- Hilt
+- DataStore
+- Keystore
+- Ktor Client
+- Многомодульность: Feature + Core
 
 ## Связаться со мной
 Tg: https://t.me/rartka
